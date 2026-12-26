@@ -1,0 +1,57 @@
+{
+  "period": "2024-01",
+  "source_url": "https://s3.amazonaws.com/tripdata/JC-202401-citibike-tripdata.csv.zip",
+  "archive_bytes": 1883296,
+  "sha256": "d59d149f200fb81e204099afb0f76f1b02267bb2d605e92309e6f9974b176e15",
+  "scope": "NJ origin IDs matching (JC|HB)[0-9]+",
+  "split": "2024-01-25T00:00:00",
+  "raw_records": 50661,
+  "valid_trips": 50651,
+  "panel_departures": 50651,
+  "panel_rows": 61752,
+  "zero_station_hours": 37894,
+  "stations": 83,
+  "train_hours_per_station": 576,
+  "test_hours_per_station": 168,
+  "cold_start_test_departures_excluded": 0,
+  "busy_stations": [
+    "HB102",
+    "JC115",
+    "HB101",
+    "JC109",
+    "JC066",
+    "HB105",
+    "HB609",
+    "JC009",
+    "HB501",
+    "HB603",
+    "JC116",
+    "HB502",
+    "HB402",
+    "HB303",
+    "HB103",
+    "JC008",
+    "HB407"
+  ],
+  "overall": {
+    "n": 13944,
+    "station_weekhour_mae": 0.727302,
+    "poisson_mae": 0.73958
+  },
+  "busy": {
+    "n": 2856,
+    "station_weekhour_mae": 1.194736,
+    "poisson_mae": 1.18594
+  },
+  "software": {
+    "python": "3.12.16",
+    "scikit-learn": "1.8.0",
+    "duckdb": "1.4.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "example": {
+    "station": "HB101",
+    "monday_08_forecast": 2.139
+  }
+}

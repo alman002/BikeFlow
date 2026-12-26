@@ -1,0 +1,10 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*.zip
+*.csv
+web/local-atlas.json
+.browser/
