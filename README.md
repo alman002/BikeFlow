@@ -71,12 +71,12 @@ flowchart LR
 
 ```bash
 python -m unittest discover -s tests -v
-python -m pip install playwright==1.51.0
+python -m pip install playwright==1.62.0
 python -m playwright install chromium
 python scripts/browser_check.py
 ```
 
-Linux CI installs browser OS dependencies too. The browser test starts the real launcher, checks map and keyboard controls, changes weekday and hour, verifies mobile fit, and asserts no external page requests. `--screenshots` captures the running tour and, if built, the real research layer. Set `CHROMIUM_BIN` to use an installed compatible Chromium. The GitHub Actions workflow tests and packages the offline app as a downloadable artifact; it does not host a public server.
+Linux CI is pinned to Ubuntu 24.04 and uses the runner browser when present, installing dependencies and a compatible headless shell otherwise. The browser test starts the real launcher, checks map and keyboard controls, changes weekday and hour, verifies mobile fit, and asserts no external page requests. `--screenshots` captures the running tour and, if built, the real research layer. Set `CHROMIUM_BIN` to use an installed compatible Chromium. The GitHub Actions workflow tests and packages the offline app as a downloadable artifact; it does not host a public server.
 
 ## Data and credits
 
